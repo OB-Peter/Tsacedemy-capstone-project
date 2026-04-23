@@ -1,0 +1,38 @@
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment Files
+.env
+.env.local
+.env.production.local
+.env.development.local
+
+# Logs
+*.log
+logs/
+
+# Backup Files
+*.backup
+*.bak
+*.orig

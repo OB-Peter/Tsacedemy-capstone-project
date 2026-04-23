@@ -1,0 +1,33 @@
+# Node
+node_modules/
+npm-debug.log
+.git
+.gitignore
+README.md
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Test files
+tests/
+test/
+*.test.*
+*.spec.*
